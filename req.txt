@@ -1,3 +1,5 @@
+# it is the requirements file
+
 fastapi==0.110.0
 uvicorn[standard]==0.29.0
 
