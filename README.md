@@ -1,1 +1,1 @@
-# FastAPI capstone prject
+# FastAPI capstone project
